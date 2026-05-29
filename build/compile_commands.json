@@ -1,0 +1,56 @@
+[
+{
+  "directory": "D:/laba___14/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/Lab13.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\Lab13.dir\\src\\Joke.cpp.obj -c D:\\laba___14\\src\\Joke.cpp",
+  "file": "D:/laba___14/src/Joke.cpp",
+  "output": "CMakeFiles/Lab13.dir/src/Joke.cpp.obj"
+},
+{
+  "directory": "D:/laba___14/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/Lab13.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\Lab13.dir\\src\\Anekdot.cpp.obj -c D:\\laba___14\\src\\Anekdot.cpp",
+  "file": "D:/laba___14/src/Anekdot.cpp",
+  "output": "CMakeFiles/Lab13.dir/src/Anekdot.cpp.obj"
+},
+{
+  "directory": "D:/laba___14/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/Lab13.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\Lab13.dir\\src\\LifeStory.cpp.obj -c D:\\laba___14\\src\\LifeStory.cpp",
+  "file": "D:/laba___14/src/LifeStory.cpp",
+  "output": "CMakeFiles/Lab13.dir/src/LifeStory.cpp.obj"
+},
+{
+  "directory": "D:/laba___14/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/Lab13.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\Lab13.dir\\src\\Podkol.cpp.obj -c D:\\laba___14\\src\\Podkol.cpp",
+  "file": "D:/laba___14/src/Podkol.cpp",
+  "output": "CMakeFiles/Lab13.dir/src/Podkol.cpp.obj"
+},
+{
+  "directory": "D:/laba___14/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/Lab13.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\Lab13.dir\\src\\JokeContainer.cpp.obj -c D:\\laba___14\\src\\JokeContainer.cpp",
+  "file": "D:/laba___14/src/JokeContainer.cpp",
+  "output": "CMakeFiles/Lab13.dir/src/JokeContainer.cpp.obj"
+},
+{
+  "directory": "D:/laba___14/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/Lab13.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\Lab13.dir\\src\\JokeIteratorImpl.cpp.obj -c D:\\laba___14\\src\\JokeIteratorImpl.cpp",
+  "file": "D:/laba___14/src/JokeIteratorImpl.cpp",
+  "output": "CMakeFiles/Lab13.dir/src/JokeIteratorImpl.cpp.obj"
+},
+{
+  "directory": "D:/laba___14/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/Lab13.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\Lab13.dir\\src\\SortedJokeContainer.cpp.obj -c D:\\laba___14\\src\\SortedJokeContainer.cpp",
+  "file": "D:/laba___14/src/SortedJokeContainer.cpp",
+  "output": "CMakeFiles/Lab13.dir/src/SortedJokeContainer.cpp.obj"
+},
+{
+  "directory": "D:/laba___14/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/Lab13.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\Lab13.dir\\src\\IteratorDecorator.cpp.obj -c D:\\laba___14\\src\\IteratorDecorator.cpp",
+  "file": "D:/laba___14/src/IteratorDecorator.cpp",
+  "output": "CMakeFiles/Lab13.dir/src/IteratorDecorator.cpp.obj"
+},
+{
+  "directory": "D:/laba___14/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/Lab13.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\Lab13.dir\\main.cpp.obj -c D:\\laba___14\\main.cpp",
+  "file": "D:/laba___14/main.cpp",
+  "output": "CMakeFiles/Lab13.dir/main.cpp.obj"
+}
+]

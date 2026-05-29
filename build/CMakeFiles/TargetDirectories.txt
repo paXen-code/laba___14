@@ -1,0 +1,3 @@
+D:/laba___14/build/CMakeFiles/Lab13.dir
+D:/laba___14/build/CMakeFiles/edit_cache.dir
+D:/laba___14/build/CMakeFiles/rebuild_cache.dir
