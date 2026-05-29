@@ -191,11 +191,41 @@ CMakeFiles/Lab13.dir/src/IteratorDecorator.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/Lab13.dir/src/IteratorDecorator.cpp.s"
 	C:\msys64\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S D:\laba___14\src\IteratorDecorator.cpp -o CMakeFiles\Lab13.dir\src\IteratorDecorator.cpp.s
 
+CMakeFiles/Lab13.dir/src/SQLiteJokeContainer.cpp.obj: CMakeFiles/Lab13.dir/flags.make
+CMakeFiles/Lab13.dir/src/SQLiteJokeContainer.cpp.obj: CMakeFiles/Lab13.dir/includes_CXX.rsp
+CMakeFiles/Lab13.dir/src/SQLiteJokeContainer.cpp.obj: D:/laba___14/src/SQLiteJokeContainer.cpp
+CMakeFiles/Lab13.dir/src/SQLiteJokeContainer.cpp.obj: CMakeFiles/Lab13.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\laba___14\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Building CXX object CMakeFiles/Lab13.dir/src/SQLiteJokeContainer.cpp.obj"
+	C:\msys64\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/Lab13.dir/src/SQLiteJokeContainer.cpp.obj -MF CMakeFiles\Lab13.dir\src\SQLiteJokeContainer.cpp.obj.d -o CMakeFiles\Lab13.dir\src\SQLiteJokeContainer.cpp.obj -c D:\laba___14\src\SQLiteJokeContainer.cpp
+
+CMakeFiles/Lab13.dir/src/SQLiteJokeContainer.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/Lab13.dir/src/SQLiteJokeContainer.cpp.i"
+	C:\msys64\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E D:\laba___14\src\SQLiteJokeContainer.cpp > CMakeFiles\Lab13.dir\src\SQLiteJokeContainer.cpp.i
+
+CMakeFiles/Lab13.dir/src/SQLiteJokeContainer.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/Lab13.dir/src/SQLiteJokeContainer.cpp.s"
+	C:\msys64\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S D:\laba___14\src\SQLiteJokeContainer.cpp -o CMakeFiles\Lab13.dir\src\SQLiteJokeContainer.cpp.s
+
+CMakeFiles/Lab13.dir/src/SQLiteJokeIterator.cpp.obj: CMakeFiles/Lab13.dir/flags.make
+CMakeFiles/Lab13.dir/src/SQLiteJokeIterator.cpp.obj: CMakeFiles/Lab13.dir/includes_CXX.rsp
+CMakeFiles/Lab13.dir/src/SQLiteJokeIterator.cpp.obj: D:/laba___14/src/SQLiteJokeIterator.cpp
+CMakeFiles/Lab13.dir/src/SQLiteJokeIterator.cpp.obj: CMakeFiles/Lab13.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\laba___14\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_10) "Building CXX object CMakeFiles/Lab13.dir/src/SQLiteJokeIterator.cpp.obj"
+	C:\msys64\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/Lab13.dir/src/SQLiteJokeIterator.cpp.obj -MF CMakeFiles\Lab13.dir\src\SQLiteJokeIterator.cpp.obj.d -o CMakeFiles\Lab13.dir\src\SQLiteJokeIterator.cpp.obj -c D:\laba___14\src\SQLiteJokeIterator.cpp
+
+CMakeFiles/Lab13.dir/src/SQLiteJokeIterator.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/Lab13.dir/src/SQLiteJokeIterator.cpp.i"
+	C:\msys64\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E D:\laba___14\src\SQLiteJokeIterator.cpp > CMakeFiles\Lab13.dir\src\SQLiteJokeIterator.cpp.i
+
+CMakeFiles/Lab13.dir/src/SQLiteJokeIterator.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/Lab13.dir/src/SQLiteJokeIterator.cpp.s"
+	C:\msys64\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S D:\laba___14\src\SQLiteJokeIterator.cpp -o CMakeFiles\Lab13.dir\src\SQLiteJokeIterator.cpp.s
+
 CMakeFiles/Lab13.dir/main.cpp.obj: CMakeFiles/Lab13.dir/flags.make
 CMakeFiles/Lab13.dir/main.cpp.obj: CMakeFiles/Lab13.dir/includes_CXX.rsp
 CMakeFiles/Lab13.dir/main.cpp.obj: D:/laba___14/main.cpp
 CMakeFiles/Lab13.dir/main.cpp.obj: CMakeFiles/Lab13.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\laba___14\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Building CXX object CMakeFiles/Lab13.dir/main.cpp.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\laba___14\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_11) "Building CXX object CMakeFiles/Lab13.dir/main.cpp.obj"
 	C:\msys64\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/Lab13.dir/main.cpp.obj -MF CMakeFiles\Lab13.dir\main.cpp.obj.d -o CMakeFiles\Lab13.dir\main.cpp.obj -c D:\laba___14\main.cpp
 
 CMakeFiles/Lab13.dir/main.cpp.i: cmake_force
@@ -216,6 +246,8 @@ Lab13_OBJECTS = \
 "CMakeFiles/Lab13.dir/src/JokeIteratorImpl.cpp.obj" \
 "CMakeFiles/Lab13.dir/src/SortedJokeContainer.cpp.obj" \
 "CMakeFiles/Lab13.dir/src/IteratorDecorator.cpp.obj" \
+"CMakeFiles/Lab13.dir/src/SQLiteJokeContainer.cpp.obj" \
+"CMakeFiles/Lab13.dir/src/SQLiteJokeIterator.cpp.obj" \
 "CMakeFiles/Lab13.dir/main.cpp.obj"
 
 # External object files for target Lab13
@@ -229,12 +261,15 @@ Lab13.exe: CMakeFiles/Lab13.dir/src/JokeContainer.cpp.obj
 Lab13.exe: CMakeFiles/Lab13.dir/src/JokeIteratorImpl.cpp.obj
 Lab13.exe: CMakeFiles/Lab13.dir/src/SortedJokeContainer.cpp.obj
 Lab13.exe: CMakeFiles/Lab13.dir/src/IteratorDecorator.cpp.obj
+Lab13.exe: CMakeFiles/Lab13.dir/src/SQLiteJokeContainer.cpp.obj
+Lab13.exe: CMakeFiles/Lab13.dir/src/SQLiteJokeIterator.cpp.obj
 Lab13.exe: CMakeFiles/Lab13.dir/main.cpp.obj
 Lab13.exe: CMakeFiles/Lab13.dir/build.make
+Lab13.exe: C:/msys64/ucrt64/lib/libsqlite3.dll.a
 Lab13.exe: CMakeFiles/Lab13.dir/linkLibs.rsp
 Lab13.exe: CMakeFiles/Lab13.dir/objects1.rsp
 Lab13.exe: CMakeFiles/Lab13.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=D:\laba___14\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_10) "Linking CXX executable Lab13.exe"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=D:\laba___14\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_12) "Linking CXX executable Lab13.exe"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles\Lab13.dir\link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.

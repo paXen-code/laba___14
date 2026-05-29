@@ -16,6 +16,8 @@ set(CMAKE_DEPENDS_DEPENDENCY_FILES
   "D:/laba___14/src/JokeIteratorImpl.cpp" "CMakeFiles/Lab13.dir/src/JokeIteratorImpl.cpp.obj" "gcc" "CMakeFiles/Lab13.dir/src/JokeIteratorImpl.cpp.obj.d"
   "D:/laba___14/src/LifeStory.cpp" "CMakeFiles/Lab13.dir/src/LifeStory.cpp.obj" "gcc" "CMakeFiles/Lab13.dir/src/LifeStory.cpp.obj.d"
   "D:/laba___14/src/Podkol.cpp" "CMakeFiles/Lab13.dir/src/Podkol.cpp.obj" "gcc" "CMakeFiles/Lab13.dir/src/Podkol.cpp.obj.d"
+  "D:/laba___14/src/SQLiteJokeContainer.cpp" "CMakeFiles/Lab13.dir/src/SQLiteJokeContainer.cpp.obj" "gcc" "CMakeFiles/Lab13.dir/src/SQLiteJokeContainer.cpp.obj.d"
+  "D:/laba___14/src/SQLiteJokeIterator.cpp" "CMakeFiles/Lab13.dir/src/SQLiteJokeIterator.cpp.obj" "gcc" "CMakeFiles/Lab13.dir/src/SQLiteJokeIterator.cpp.obj.d"
   "D:/laba___14/src/SortedJokeContainer.cpp" "CMakeFiles/Lab13.dir/src/SortedJokeContainer.cpp.obj" "gcc" "CMakeFiles/Lab13.dir/src/SortedJokeContainer.cpp.obj.d"
   )
 

@@ -2,10 +2,31 @@
 	"configurations" : 
 	[
 		{
-			"abstractTargets" : [],
+			"abstractTargets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "SQLite3::SQLite3::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-SQLite3__SQLite3-Debug-a84990732b25ca5853d7.json",
+					"name" : "SQLite3::SQLite3",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "SQLite::SQLite3::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-SQLite__SQLite3-Debug-1dcacebdfd8d06385ed3.json",
+					"name" : "SQLite::SQLite3",
+					"projectIndex" : 0
+				}
+			],
 			"directories" : 
 			[
 				{
+					"abstractTargetIndexes" : 
+					[
+						0,
+						1
+					],
 					"build" : ".",
 					"jsonFile" : "directory-.-Debug-f040eec181a89de70dbe.json",
 					"minimumCMakeVersion" : 
@@ -24,6 +45,11 @@
 			"projects" : 
 			[
 				{
+					"abstractTargetIndexes" : 
+					[
+						0,
+						1
+					],
 					"directoryIndexes" : 
 					[
 						0
@@ -40,7 +66,7 @@
 				{
 					"directoryIndex" : 0,
 					"id" : "Lab13::@6890427a1f51a3e7e1df",
-					"jsonFile" : "target-Lab13-Debug-d641290a0a72589dd919.json",
+					"jsonFile" : "target-Lab13-Debug-b10900b027c92c493093.json",
 					"name" : "Lab13",
 					"projectIndex" : 0
 				}

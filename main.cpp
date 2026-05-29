@@ -6,19 +6,17 @@
 #include "include/Anekdot.h"
 #include "include/LifeStory.h"
 #include "include/Podkol.h"
-#include "include/JokeContainer.h"
-#include "include/SortedJokeContainer.h"
-#include "include/JokeIterator.h"
-#include "include/IteratorDecorator.h"
+#include "include/SQLiteJokeContainer.h"
+#include "include/SQLiteJokeIterator.h"
 
 using namespace std;
 
-double averageFunnyLevel(JokeIterator& it) {
-    int sum = 0, count = 0;
-    it.reset();
-    while (it.hasNext()) { sum += it.next()->calculateFunnyLevel(); count++; }
-    it.reset();
-    return count ? (double)sum / count : 0;
+unique_ptr<Joke> createRandomJoke(int index) {
+    string name = "Шутник_" + to_string(rand() % 5 + 1);
+    int type = rand() % 3;
+    if (type == 0) return make_unique<Anekdot>(name, rand()%10+1, rand()%10+1, rand()%10+1, "Анекдот_"+to_string(index));
+    if (type == 1) return make_unique<LifeStory>(name, rand()%10+1, rand()%10+1, rand()%10+1, rand()%2==0);
+    return make_unique<Podkol>(name, rand()%10+1, rand()%10+1, rand()%10+1, "Цель_"+to_string(index), rand()%10+1);
 }
 
 void printAllJokes(JokeIterator& it, const string& title) {
@@ -33,33 +31,28 @@ void printAllJokes(JokeIterator& it, const string& title) {
     it.reset();
 }
 
-unique_ptr<Joke> createRandomJoke(int index) {
-    string name = "Шутник_" + to_string(rand() % 5 + 1);
-    int type = rand() % 3;
-    if (type == 0) return make_unique<Anekdot>(name, rand()%10+1, rand()%10+1, rand()%10+1, "Анекдот_"+to_string(index));
-    if (type == 1) return make_unique<LifeStory>(name, rand()%10+1, rand()%10+1, rand()%10+1, rand()%2==0);
-    return make_unique<Podkol>(name, rand()%10+1, rand()%10+1, rand()%10+1, "Цель_"+to_string(index), rand()%10+1);
-}
-
 int main() {
     setlocale(LC_ALL, "Russian");
     srand(time(0));
-    cout << "========== ЛР13 КОММИТ 0: Начальная структура ==========" << endl;
+    cout << "========== ЛР13 КОММИТ 1: SQLite контейнер с итератором ==========" << endl;
     
-    JokeContainer normal;
-    SortedJokeContainer sorted;
+    SQLiteJokeContainer sqlContainer("jokes.db");
+    
     int N = 5;
+    cout << "\nДобавляем " << N << " шуток в SQLite БД:" << endl;
     for (int i = 0; i < N; i++) {
         auto joke = createRandomJoke(i+1);
-        normal.add(move(joke->copy()));
-        sorted.add(move(joke->copy()));
+        cout << "  Шутка " << i+1 << ": ";
+        joke->printInfo();
+        cout << endl;
+        sqlContainer.add(move(joke));
     }
     
-    auto it1 = normal.createIterator();
-    auto it2 = sorted.createIterator();
-    printAllJokes(*it1, "Обычный контейнер:");
-    printAllJokes(*it2, "Отсортированный контейнер:");
-    cout << "Средний уровень: " << averageFunnyLevel(*it1) << "/10" << endl;
+    cout << "\nВсего шуток в БД: " << sqlContainer.size() << endl;
+    
+    cout << "\nЧтение шуток из БД через итератор:" << endl;
+    auto it = sqlContainer.createIterator();
+    printAllJokes(*it, "Шутки из SQLite:");
     
     return 0;
 }

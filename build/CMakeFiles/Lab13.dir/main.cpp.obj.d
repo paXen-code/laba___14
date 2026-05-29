@@ -166,12 +166,15 @@ CMakeFiles/Lab13.dir/main.cpp.obj: D:\laba___14\main.cpp \
  C:/msys64/ucrt64/include/c++/15.2.0/pstl/execution_defs.h \
  D:\laba___14\include/Anekdot.h D:\laba___14\include/Joke.h \
  D:\laba___14\include/LifeStory.h D:\laba___14\include/Podkol.h \
+ D:\laba___14\include/SQLiteJokeContainer.h \
+ C:/msys64/ucrt64/include/sqlite3.h \
+ C:/msys64/ucrt64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/stdarg.h \
+ C:/msys64/ucrt64/include/stdarg.h \
+ C:/msys64/ucrt64/include/_mingw_stdarg.h \
  D:\laba___14\include/JokeContainer.h \
  C:/msys64/ucrt64/include/c++/15.2.0/vector \
  C:/msys64/ucrt64/include/c++/15.2.0/bits/stl_vector.h \
  C:/msys64/ucrt64/include/c++/15.2.0/bits/stl_bvector.h \
  C:/msys64/ucrt64/include/c++/15.2.0/bits/vector.tcc \
- D:\laba___14\include/SortedJokeContainer.h \
- D:\laba___14\include/JokeContainer.h D:\laba___14\include/JokeIterator.h \
- D:\laba___14\include/IteratorDecorator.h \
+ D:\laba___14\include/SQLiteJokeIterator.h \
  D:\laba___14\include/JokeIterator.h
