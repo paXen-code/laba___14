@@ -14,7 +14,10 @@ public:
 
     unique_ptr<Joke> copy() const override;
     void printInfo() const override;
-    // calculateFunnyLevel унаследован от Joke, использует стратегию
+    
+protected:
+    void prepare() const override;
+    void deliver() const override;
 };
 
 #endif

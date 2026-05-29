@@ -28,12 +28,21 @@ public:
     int getCharisma() const { return charisma; }
     
     void setStrategy(unique_ptr<JokeRatingStrategy> newStrategy);
-    virtual int calculateFunnyLevel() const;  // теперь virtual
+    virtual int calculateFunnyLevel() const;
 
     virtual unique_ptr<Joke> copy() const = 0;
     virtual bool operator<(const Joke& other) const;
     virtual bool operator==(const Joke& other) const;
     virtual void printInfo() const;
+    
+    // Шаблонный метод
+    void performJoke() const;
+    
+protected:
+    // Шаги, которые переопределяют наследники
+    virtual void prepare() const = 0;
+    virtual void deliver() const = 0;
+    virtual void getReaction() const;
 };
 
 #endif

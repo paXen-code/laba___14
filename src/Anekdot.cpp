@@ -18,3 +18,14 @@ void Anekdot::printInfo() const {
     cout << "Анекдот \"" << name_anekdot << "\", шутник: " << joker_name
          << ", смешной: " << calculateFunnyLevel() << "/10";
 }
+
+void Anekdot::prepare() const {
+    cout << "  Подготовка: Продумываю интонацию и паузы" << endl;
+    cout << "  (анекдот требует точного тайминга)" << endl;
+}
+
+void Anekdot::deliver() const {
+    cout << "  Рассказ: - Знаешь анекдот про " << name_anekdot << "?" << endl;
+    cout << "           - Идёт мужик по лесу... А там медведь ему говорит..." << endl;
+    cout << "           - БАХ! Панчлайн!!! (все смеются)" << endl;
+}

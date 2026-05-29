@@ -15,6 +15,10 @@ public:
 
     unique_ptr<Joke> copy() const override;
     void printInfo() const override;
+    
+protected:
+    void prepare() const override;
+    void deliver() const override;
 };
 
 #endif

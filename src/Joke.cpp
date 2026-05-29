@@ -33,3 +33,22 @@ bool Joke::operator==(const Joke& other) const {
 void Joke::printInfo() const {
     cout << "Шутник: " << joker_name << " | Уровень: " << calculateFunnyLevel() << "/10";
 }
+
+void Joke::getReaction() const {
+    int level = calculateFunnyLevel();
+    if (level >= 8) {
+        cout << "  Реакция: Громкий смех и аплодисменты!" << endl;
+    } else if (level >= 5) {
+        cout << "  Реакция: Улыбка и лёгкий смех" << endl;
+    } else {
+        cout << "  Реакция: Тишина... Не смешно" << endl;
+    }
+}
+
+void Joke::performJoke() const {
+    cout << "\n=== Номер в исполнении " << joker_name << " ===" << endl;
+    prepare();
+    deliver();
+    getReaction();
+    cout << "=== Конец выступления ===" << endl;
+}

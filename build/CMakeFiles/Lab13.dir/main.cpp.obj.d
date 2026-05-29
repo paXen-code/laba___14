@@ -147,9 +147,13 @@ CMakeFiles/Lab13.dir/main.cpp.obj: D:\laba___14\main.cpp \
  C:/msys64/ucrt64/include/c++/15.2.0/bits/codecvt.h \
  C:/msys64/ucrt64/include/c++/15.2.0/bits/locale_facets_nonio.tcc \
  C:/msys64/ucrt64/include/c++/15.2.0/bits/locale_conv.h \
- D:\laba___14\include/Joke.h C:/msys64/ucrt64/include/c++/15.2.0/memory \
- C:/msys64/ucrt64/include/c++/15.2.0/bits/stl_tempbuf.h \
+ C:/msys64/ucrt64/include/c++/15.2.0/vector \
  C:/msys64/ucrt64/include/c++/15.2.0/bits/stl_uninitialized.h \
+ C:/msys64/ucrt64/include/c++/15.2.0/bits/stl_vector.h \
+ C:/msys64/ucrt64/include/c++/15.2.0/bits/stl_bvector.h \
+ C:/msys64/ucrt64/include/c++/15.2.0/bits/vector.tcc \
+ C:/msys64/ucrt64/include/c++/15.2.0/memory \
+ C:/msys64/ucrt64/include/c++/15.2.0/bits/stl_tempbuf.h \
  C:/msys64/ucrt64/include/c++/15.2.0/bits/stl_raw_storage_iter.h \
  C:/msys64/ucrt64/include/c++/15.2.0/bits/align.h \
  C:/msys64/ucrt64/include/c++/15.2.0/bits/unique_ptr.h \
@@ -164,6 +168,6 @@ CMakeFiles/Lab13.dir/main.cpp.obj: D:\laba___14\main.cpp \
  C:/msys64/ucrt64/include/c++/15.2.0/backward/auto_ptr.h \
  C:/msys64/ucrt64/include/c++/15.2.0/pstl/glue_memory_defs.h \
  C:/msys64/ucrt64/include/c++/15.2.0/pstl/execution_defs.h \
- D:\laba___14\include/Anekdot.h D:\laba___14\include/Joke.h \
- D:\laba___14\include/LifeStory.h D:\laba___14\include/Podkol.h \
- D:\laba___14\include/JokeRatingStrategy.h
+ D:\laba___14\include/Joke.h D:\laba___14\include/Anekdot.h \
+ D:\laba___14\include/Joke.h D:\laba___14\include/LifeStory.h \
+ D:\laba___14\include/Podkol.h D:\laba___14\include/JokeRatingStrategy.h
