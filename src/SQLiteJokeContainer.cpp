@@ -1,87 +1,50 @@
-#include "SQLiteJokeContainer.h"
-#include "SQLiteJokeIterator.h"
-#include "Anekdot.h"
-#include "LifeStory.h"
-#include "Podkol.h"
-#include <iostream>
-#include <sstream>
+#include "SortedJokeContainer.h"
+#include "JokeIterator.h"
 
-SQLiteJokeContainer::SQLiteJokeContainer(const string& path) : dbPath(path), db(nullptr) {
-    sqlite3_open(dbPath.c_str(), &db);
-    createTable();
-    cout << "[SQLite] База данных открыта: " << dbPath << endl;
-}
+class SortedJokeIteratorImpl : public JokeIterator {
+private:
+    const SortedJokeContainer& container;
+    size_t currentIndex;
 
-SQLiteJokeContainer::~SQLiteJokeContainer() {
-    if (db) sqlite3_close(db);
-    cout << "[SQLite] База данных закрыта" << endl;
-}
+public:
+    SortedJokeIteratorImpl(const SortedJokeContainer& cont) : container(cont), currentIndex(0) {}
+    bool hasNext() const override { return currentIndex < container.size(); }
+    Joke* next() override { return hasNext() ? container.get(currentIndex++) : nullptr; }
+    void reset() override { currentIndex = 0; }
+    unique_ptr<JokeIterator> copy() const override {
+        return make_unique<SortedJokeIteratorImpl>(container);
+    }
+};
 
-void SQLiteJokeContainer::createTable() {
-    const char* sql = R"(
-        CREATE TABLE IF NOT EXISTS jokes (
-            id INTEGER PRIMARY KEY AUTOINCREMENT,
-            type TEXT NOT NULL,
-            joker_name TEXT NOT NULL,
-            score INTEGER,
-            relevance INTEGER,
-            charisma INTEGER,
-            specific_fields TEXT
-        );
-    )";
-    char* errMsg = nullptr;
-    sqlite3_exec(db, sql, nullptr, nullptr, &errMsg);
-    if (errMsg) {
-        cout << "[SQLite] Ошибка создания таблицы: " << errMsg << endl;
-        sqlite3_free(errMsg);
-    } else {
-        cout << "[SQLite] Таблица jokes создана/существует" << endl;
+SortedJokeContainer::SortedJokeContainer(const SortedJokeContainer& other) {
+    for (const auto& joke : other.jokes) {
+        if (joke) jokes.push_back(joke->copy());
     }
 }
 
-string SQLiteJokeContainer::getTypeString(const Joke* joke) const {
-    if (dynamic_cast<const Anekdot*>(joke)) return "Anekdot";
-    if (dynamic_cast<const LifeStory*>(joke)) return "LifeStory";
-    if (dynamic_cast<const Podkol*>(joke)) return "Podkol";
-    return "Unknown";
-}
-
-string SQLiteJokeContainer::getSpecificFields(const Joke* joke) const {
-    stringstream ss;
-    if (auto a = dynamic_cast<const Anekdot*>(joke)) {
-        ss << "name_anekdot:" << a->getJokerName();
+SortedJokeContainer& SortedJokeContainer::operator=(const SortedJokeContainer& other) {
+    if (this != &other) {
+        jokes.clear();
+        for (const auto& joke : other.jokes) {
+            if (joke) jokes.push_back(joke->copy());
+        }
     }
-    return ss.str();
+    return *this;
 }
 
-void SQLiteJokeContainer::add(unique_ptr<Joke> joke) {
-    string typeStr = getTypeString(joke.get());
-    string sql = "INSERT INTO jokes (type, joker_name, score, relevance, charisma, specific_fields) VALUES (?, ?, ?, ?, ?, ?);";
-    
-    sqlite3_stmt* stmt;
-    sqlite3_prepare_v2(db, sql.c_str(), -1, &stmt, nullptr);
-    sqlite3_bind_text(stmt, 1, typeStr.c_str(), -1, SQLITE_STATIC);
-    sqlite3_bind_text(stmt, 2, joke->getJokerName().c_str(), -1, SQLITE_STATIC);
-    sqlite3_bind_int(stmt, 3, joke->getScore());
-    sqlite3_bind_int(stmt, 4, joke->getRelevance());
-    sqlite3_bind_int(stmt, 5, joke->getCharisma());
-    sqlite3_bind_text(stmt, 6, getSpecificFields(joke.get()).c_str(), -1, SQLITE_STATIC);
-    
-    sqlite3_step(stmt);
-    sqlite3_finalize(stmt);
-    cout << "[SQLite] Добавлена шутка типа " << typeStr << endl;
+void SortedJokeContainer::add(unique_ptr<Joke> joke) {
+    int newLevel = joke->calculateFunnyLevel();
+    auto it = jokes.begin();
+    while (it != jokes.end() && (*it)->calculateFunnyLevel() < newLevel) ++it;
+    jokes.insert(it, move(joke));
 }
 
-size_t SQLiteJokeContainer::size() const {
-    const char* sql = "SELECT COUNT(*) FROM jokes;";
-    sqlite3_stmt* stmt;
-    sqlite3_prepare_v2(db, sql, -1, &stmt, nullptr);
-    sqlite3_step(stmt);
-    int count = sqlite3_column_int(stmt, 0);
-    sqlite3_finalize(stmt);
-    return count;
+size_t SortedJokeContainer::size() const { return jokes.size(); }
+
+unique_ptr<JokeIterator> SortedJokeContainer::createIterator() {
+    return make_unique<SortedJokeIteratorImpl>(*this);
 }
 
-unique_ptr<JokeIterator> SQLiteJokeContainer::createIterator() {
-    return make_unique<SQLiteJokeIterator>(db);
+Joke* SortedJokeContainer::get(size_t index) const {
+    return (index < jokes.size()) ? jokes[index].get() : nullptr;
 }

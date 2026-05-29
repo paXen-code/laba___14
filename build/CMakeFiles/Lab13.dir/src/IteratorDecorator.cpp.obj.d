@@ -159,4 +159,5 @@ CMakeFiles/Lab13.dir/src/IteratorDecorator.cpp.obj: \
  C:/msys64/ucrt64/include/c++/15.2.0/bits/ostream.tcc \
  C:/msys64/ucrt64/include/c++/15.2.0/istream \
  C:/msys64/ucrt64/include/c++/15.2.0/bits/istream.tcc \
- D:/laba___14/include/Anekdot.h
+ D:/laba___14/include/Anekdot.h D:/laba___14/include/LifeStory.h \
+ D:/laba___14/include/Podkol.h

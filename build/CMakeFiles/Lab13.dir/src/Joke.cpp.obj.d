@@ -155,4 +155,5 @@ CMakeFiles/Lab13.dir/src/Joke.cpp.obj: D:\laba___14\src\Joke.cpp \
  C:/msys64/ucrt64/include/c++/15.2.0/bits/atomic_lockfree_defines.h \
  C:/msys64/ucrt64/include/c++/15.2.0/backward/auto_ptr.h \
  C:/msys64/ucrt64/include/c++/15.2.0/pstl/glue_memory_defs.h \
- C:/msys64/ucrt64/include/c++/15.2.0/pstl/execution_defs.h
+ C:/msys64/ucrt64/include/c++/15.2.0/pstl/execution_defs.h \
+ D:/laba___14/include/JokeRatingStrategy.h D:/laba___14/include/Joke.h

@@ -6,8 +6,7 @@
 #include "include/Anekdot.h"
 #include "include/LifeStory.h"
 #include "include/Podkol.h"
-#include "include/SQLiteJokeContainer.h"
-#include "include/SQLiteJokeIterator.h"
+#include "include/JokeRatingStrategy.h"
 
 using namespace std;
 
@@ -19,40 +18,35 @@ unique_ptr<Joke> createRandomJoke(int index) {
     return make_unique<Podkol>(name, rand()%10+1, rand()%10+1, rand()%10+1, "Цель_"+to_string(index), rand()%10+1);
 }
 
-void printAllJokes(JokeIterator& it, const string& title) {
-    cout << title << endl;
-    it.reset();
-    int cnt = 1;
-    while (it.hasNext()) {
-        cout << "  " << cnt++ << ". ";
-        it.next()->printInfo();
-        cout << endl;
-    }
-    it.reset();
-}
-
 int main() {
     setlocale(LC_ALL, "Russian");
     srand(time(0));
-    cout << "========== ЛР13 КОММИТ 1: SQLite контейнер с итератором ==========" << endl;
     
-    SQLiteJokeContainer sqlContainer("jokes.db");
+    cout << "========== ЛР13 КОММИТ 2: Паттерн Стратегия ==========" << endl;
     
-    int N = 5;
-    cout << "\nДобавляем " << N << " шуток в SQLite БД:" << endl;
-    for (int i = 0; i < N; i++) {
-        auto joke = createRandomJoke(i+1);
-        cout << "  Шутка " << i+1 << ": ";
-        joke->printInfo();
-        cout << endl;
-        sqlContainer.add(move(joke));
-    }
+    auto joke = createRandomJoke(1);
     
-    cout << "\nВсего шуток в БД: " << sqlContainer.size() << endl;
+    cout << "\nИсходная шутка:" << endl;
+    joke->printInfo();
+    cout << "\n  Оценка: " << joke->getScore() 
+         << " | Уместность: " << joke->getRelevance() 
+         << " | Харизма: " << joke->getCharisma() << endl;
     
-    cout << "\nЧтение шуток из БД через итератор:" << endl;
-    auto it = sqlContainer.createIterator();
-    printAllJokes(*it, "Шутки из SQLite:");
+    cout << "\nПрименение разных стратегий:" << endl;
+    
+    joke->setStrategy(make_unique<ScoreStrategy>());
+    cout << "  Стратегия (оценка): " << joke->calculateFunnyLevel() << "/10" << endl;
+    
+    joke->setStrategy(make_unique<RelevanceStrategy>());
+    cout << "  Стратегия (уместность): " << joke->calculateFunnyLevel() << "/10" << endl;
+    
+    joke->setStrategy(make_unique<CharismaStrategy>());
+    cout << "  Стратегия (харизма): " << joke->calculateFunnyLevel() << "/10" << endl;
+    
+    joke->setStrategy(make_unique<CombinedStrategy>());
+    cout << "  Стратегия (комбинированная): " << joke->calculateFunnyLevel() << "/10" << endl;
+    
+    cout << "\n========== КОНЕЦ ДЕМОНСТРАЦИИ ==========" << endl;
     
     return 0;
 }

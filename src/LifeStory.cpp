@@ -14,10 +14,6 @@ unique_ptr<Joke> LifeStory::copy() const {
     return make_unique<LifeStory>(*this);
 }
 
-int LifeStory::calculateFunnyLevel() const {
-    return (score + relevance * 2 + charisma) / 4;
-}
-
 void LifeStory::printInfo() const {
     cout << (isReal ? "Реальная" : "Выдуманная") << " история, шутник: " << joker_name
          << ", смешной: " << calculateFunnyLevel() << "/10";

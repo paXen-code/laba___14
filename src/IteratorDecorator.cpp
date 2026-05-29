@@ -1,11 +1,15 @@
 #include "IteratorDecorator.h"
 #include "Anekdot.h"
+#include "LifeStory.h"
+#include "Podkol.h"
 
 IteratorDecorator::IteratorDecorator(unique_ptr<JokeIterator> it) : iterator(move(it)) {}
 
-// FunnyLevelFilterIterator
+// ========== FunnyLevelFilterIterator ==========
 FunnyLevelFilterIterator::FunnyLevelFilterIterator(unique_ptr<JokeIterator> it, int minLevel)
-    : IteratorDecorator(move(it)), minFunnyLevel(minLevel), nextJoke(nullptr) { findNext(); }
+    : IteratorDecorator(move(it)), minFunnyLevel(minLevel), nextJoke(nullptr) {
+    findNext();
+}
 
 void FunnyLevelFilterIterator::findNext() {
     while (iterator->hasNext()) {
@@ -25,9 +29,11 @@ unique_ptr<JokeIterator> FunnyLevelFilterIterator::copy() const {
     return make_unique<FunnyLevelFilterIterator>(iterator->copy(), minFunnyLevel);
 }
 
-// JokerNameFilterIterator
+// ========== JokerNameFilterIterator ==========
 JokerNameFilterIterator::JokerNameFilterIterator(unique_ptr<JokeIterator> it, const string& name)
-    : IteratorDecorator(move(it)), targetName(name), nextJoke(nullptr) { findNext(); }
+    : IteratorDecorator(move(it)), targetName(name), nextJoke(nullptr) {
+    findNext();
+}
 
 void JokerNameFilterIterator::findNext() {
     while (iterator->hasNext()) {
@@ -47,9 +53,11 @@ unique_ptr<JokeIterator> JokerNameFilterIterator::copy() const {
     return make_unique<JokerNameFilterIterator>(iterator->copy(), targetName);
 }
 
-// TypeFilterIterator
+// ========== TypeFilterIterator ==========
 TypeFilterIterator::TypeFilterIterator(unique_ptr<JokeIterator> it, const type_info& type)
-    : IteratorDecorator(move(it)), targetType(type), nextJoke(nullptr) { findNext(); }
+    : IteratorDecorator(move(it)), targetType(type), nextJoke(nullptr) {
+    findNext();
+}
 
 void TypeFilterIterator::findNext() {
     while (iterator->hasNext()) {

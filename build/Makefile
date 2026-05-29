@@ -320,54 +320,6 @@ src/Podkol.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\Lab13.dir\build.make CMakeFiles/Lab13.dir/src/Podkol.cpp.s
 .PHONY : src/Podkol.cpp.s
 
-src/SQLiteJokeContainer.obj: src/SQLiteJokeContainer.cpp.obj
-.PHONY : src/SQLiteJokeContainer.obj
-
-# target to build an object file
-src/SQLiteJokeContainer.cpp.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\Lab13.dir\build.make CMakeFiles/Lab13.dir/src/SQLiteJokeContainer.cpp.obj
-.PHONY : src/SQLiteJokeContainer.cpp.obj
-
-src/SQLiteJokeContainer.i: src/SQLiteJokeContainer.cpp.i
-.PHONY : src/SQLiteJokeContainer.i
-
-# target to preprocess a source file
-src/SQLiteJokeContainer.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\Lab13.dir\build.make CMakeFiles/Lab13.dir/src/SQLiteJokeContainer.cpp.i
-.PHONY : src/SQLiteJokeContainer.cpp.i
-
-src/SQLiteJokeContainer.s: src/SQLiteJokeContainer.cpp.s
-.PHONY : src/SQLiteJokeContainer.s
-
-# target to generate assembly for a file
-src/SQLiteJokeContainer.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\Lab13.dir\build.make CMakeFiles/Lab13.dir/src/SQLiteJokeContainer.cpp.s
-.PHONY : src/SQLiteJokeContainer.cpp.s
-
-src/SQLiteJokeIterator.obj: src/SQLiteJokeIterator.cpp.obj
-.PHONY : src/SQLiteJokeIterator.obj
-
-# target to build an object file
-src/SQLiteJokeIterator.cpp.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\Lab13.dir\build.make CMakeFiles/Lab13.dir/src/SQLiteJokeIterator.cpp.obj
-.PHONY : src/SQLiteJokeIterator.cpp.obj
-
-src/SQLiteJokeIterator.i: src/SQLiteJokeIterator.cpp.i
-.PHONY : src/SQLiteJokeIterator.i
-
-# target to preprocess a source file
-src/SQLiteJokeIterator.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\Lab13.dir\build.make CMakeFiles/Lab13.dir/src/SQLiteJokeIterator.cpp.i
-.PHONY : src/SQLiteJokeIterator.cpp.i
-
-src/SQLiteJokeIterator.s: src/SQLiteJokeIterator.cpp.s
-.PHONY : src/SQLiteJokeIterator.s
-
-# target to generate assembly for a file
-src/SQLiteJokeIterator.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\Lab13.dir\build.make CMakeFiles/Lab13.dir/src/SQLiteJokeIterator.cpp.s
-.PHONY : src/SQLiteJokeIterator.cpp.s
-
 src/SortedJokeContainer.obj: src/SortedJokeContainer.cpp.obj
 .PHONY : src/SortedJokeContainer.obj
 
@@ -425,12 +377,6 @@ help:
 	@echo ... src/Podkol.obj
 	@echo ... src/Podkol.i
 	@echo ... src/Podkol.s
-	@echo ... src/SQLiteJokeContainer.obj
-	@echo ... src/SQLiteJokeContainer.i
-	@echo ... src/SQLiteJokeContainer.s
-	@echo ... src/SQLiteJokeIterator.obj
-	@echo ... src/SQLiteJokeIterator.i
-	@echo ... src/SQLiteJokeIterator.s
 	@echo ... src/SortedJokeContainer.obj
 	@echo ... src/SortedJokeContainer.i
 	@echo ... src/SortedJokeContainer.s

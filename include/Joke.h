@@ -7,12 +7,15 @@
 
 using namespace std;
 
+class JokeRatingStrategy;
+
 class Joke {
 protected:
     string joker_name;
     int score;
     int relevance;
     int charisma;
+    unique_ptr<JokeRatingStrategy> strategy;
 
 public:
     Joke(string name, int s, int r, int c);
@@ -23,11 +26,13 @@ public:
     int getScore() const { return score; }
     int getRelevance() const { return relevance; }
     int getCharisma() const { return charisma; }
+    
+    void setStrategy(unique_ptr<JokeRatingStrategy> newStrategy);
+    virtual int calculateFunnyLevel() const;  // теперь virtual
 
     virtual unique_ptr<Joke> copy() const = 0;
     virtual bool operator<(const Joke& other) const;
     virtual bool operator==(const Joke& other) const;
-    virtual int calculateFunnyLevel() const;
     virtual void printInfo() const;
 };
 

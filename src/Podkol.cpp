@@ -14,11 +14,6 @@ unique_ptr<Joke> Podkol::copy() const {
     return make_unique<Podkol>(*this);
 }
 
-int Podkol::calculateFunnyLevel() const {
-    int funny = (score + charisma * 2 + relevance - offensiveness / 2);
-    return (funny < 0) ? 0 : funny;
-}
-
 void Podkol::printInfo() const {
     cout << "Подкол на " << target << ", шутник: " << joker_name
          << ", смешной: " << calculateFunnyLevel() << "/10";

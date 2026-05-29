@@ -13,7 +13,6 @@ public:
     ~LifeStory();
 
     unique_ptr<Joke> copy() const override;
-    int calculateFunnyLevel() const override;
     void printInfo() const override;
 };
 
